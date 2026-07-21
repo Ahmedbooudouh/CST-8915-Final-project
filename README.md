@@ -213,19 +213,6 @@ To deploy a new version:
 **Links Table (GitHub Repositories + Docker Hub Images)**
 =========================================================
 
-* * * * *
-
-**GitHub Repositories**
------------------------
-
-| Service | Repository URL |
-| --- | --- |
-| Store-Front | <https://github.com/Ahmedbooudouh/bestbuy-store-front-service.git> |
-| Store-Admin | <https://github.com/Ahmedbooudouh/bestbuy-store-admin.git> |
-| Order-Service | <https://github.com/Ahmedbooudouh/bestbuy-order-service.git> |
-| Product-Service | <https://github.com/Ahmedbooudouh/bestbuy-product-service.git> |
-
-* * * * *
 
 **Docker Hub Images**
 ---------------------
