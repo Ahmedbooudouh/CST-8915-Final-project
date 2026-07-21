@@ -221,8 +221,8 @@ To deploy a new version:
 | Service | Repository URL |
 | --- | --- |
 | Store-Front | <https://github.com/Ahmedbooudouh/bestbuy-store-front-service.git> |
-| Store-Admin | <https://github.com/Ahmedbooudouh/bestby-store-admin.git> |
-| Order-Service | <https://github.com/Ahmedbooudouh/bestby-order-service.git> |
+| Store-Admin | <https://github.com/Ahmedbooudouh/bestbuy-store-admin.git> |
+| Order-Service | <https://github.com/Ahmedbooudouh/bestbuy-order-service.git> |
 | Product-Service | <https://github.com/Ahmedbooudouh/bestbuy-product-service.git> |
 
 * * * * *
